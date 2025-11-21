@@ -1,0 +1,28 @@
+================================================================================
+BANDWIDTH USAGE REPORT
+================================================================================
+Timestamp: 2025-11-21T16:31:03.307355
+Spider: rakuya
+Requests sent: 22
+Responses received: 22
+Bytes sent: 2,224 bytes
+Bytes received: 81,885 bytes
+Total bandwidth (this run): 84,109 bytes (0.0802 MB / 0.000078 GB)
+================================================================================
+COST ESTIMATION (Decodo Residential Proxies)
+================================================================================
+Total items found across all cities: 261,016
+Measured sample item size: 72,663 bytes (0.000068 GB)
+Estimated Total Bandwidth: 17.6637 GB
+----------------------------------------
+Pay as you go ($3.5/GB): $61.82
+2 GB plan ($1.5/GB): $26.50
+8 GB plan ($1.375/GB): $24.29
+25 GB plan ($1.3/GB): $22.96
+50 GB plan ($1.225/GB): $21.64
+100 GB plan ($1.125/GB): $19.87
+250 GB plan ($1.0/GB): $17.66
+================================================================================
+RECOMMENDATION: Based on estimated usage of 17.66 GB
+You should buy the: 25 GB plan
+================================================================================
